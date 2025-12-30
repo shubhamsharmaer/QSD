@@ -1,0 +1,1 @@
+pm2 start /home/gyan-laude/QSD/yfinance/scripts/data_fetcher.py --name "Yfinance" --interpreter /home/gyan-laude/QSD/venv/bin/python3.12 
